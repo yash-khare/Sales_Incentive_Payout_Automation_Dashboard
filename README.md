@@ -20,6 +20,38 @@ This project demonstrates a strong blend of:
 
 ---
 
+## 🧰 Tech Stack
+
+| Layer | Technology Used |
+|-------|-----------------|
+| Programming | Python (pandas, numpy) |
+| Storage | CSV (structured data) |
+| Visualization | Power BI |
+| Version Control | Git + GitHub |
+| OS | Windows 10 |
+| Environment | Python 3.9+ |
+
+---
+
+## 💼 Business Use Case
+
+This project mirrors **real incentive compensation systems** used by organizations such as:
+
+- American Express  
+- ZS Associates  
+- Pfizer  
+- Deloitte  
+- Cognizant  
+
+and demonstrates:
+
+- **Quota-based performance analysis**  
+- **Automated payout computation**  
+- **Exception management (eligibility & adjustments)**  
+- **Insightful KPI visualization**
+
+---
+
 ## 🏗️ Project Structure
 
 Sales_Incentive_Payout_Automation_Dashboard/
@@ -101,18 +133,6 @@ The entire pipeline automates the incentive payout process in three simple steps
   - Rep Performance Overview  
   - Detailed Rep-Level Insights  
 
----
-
-## 📈 Dashboard Preview
-
-### Executive Summary
-![Executive Summary](screenshots/page1_Executive_Summary.png)
-
-### Rep Performance
-![Rep Performance](screenshots/page2_Rep_Performance.png)
-
-### Detailed Rep View
-![Detailed Rep View](screenshots/page3_Rep_Detail_View.png)
 
 ---
 
@@ -147,37 +167,6 @@ The entire pipeline automates the incentive payout process in three simple steps
 
 ---
 
-## 🧰 Tech Stack
-
-| Layer | Technology Used |
-|-------|-----------------|
-| Programming | Python (pandas, numpy) |
-| Storage | CSV (structured data) |
-| Visualization | Power BI |
-| Version Control | Git + GitHub |
-| OS | Windows 10 |
-| Environment | Python 3.9+ |
-
----
-
-## 💼 Business Use Case
-
-This project mirrors **real incentive compensation systems** used by organizations such as:
-
-- American Express  
-- ZS Associates  
-- Pfizer  
-- Deloitte  
-- Cognizant  
-
-and demonstrates:
-
-- **Quota-based performance analysis**  
-- **Automated payout computation**  
-- **Exception management (eligibility & adjustments)**  
-- **Insightful KPI visualization**
-
----
 
 ## ✨ Key Highlights
 
